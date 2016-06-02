@@ -1,11 +1,11 @@
 # Welcome to the Dynamic Image Slider Control Android wiki!
 
 Features:
-* Support Android-Marshmallow and previous versions up-to Android Jelly-beans.
 * Simply initialize Image Slider Control with Array-list of Strings (Images URL).
 * Change image using finger swipe.
 * Clickable circle indicators to jump on desired image.
 * Current position highlight using circle indicator.
+* Support Android-Marshmallow and previous versions up-to Android Jelly-beans.
 
 Image slider control is built by extending these control/libraries:
 * Android Volley library for image loading
